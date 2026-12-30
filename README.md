@@ -10,5 +10,13 @@ The aim of this project is to install several models onto the Unitree R1 Within 
 - 4.0. SLAM Motion
 - 5.0. Anything Else
 
-# Setup
+# 1.0. Setup
+
+# 2.0. YOLO
+
+# 3.0. Voice Recognition
+
+# 4.0. SLAM Motion
+
+# 5.0. Anything Else
 
