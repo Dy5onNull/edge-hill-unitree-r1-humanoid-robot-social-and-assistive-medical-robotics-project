@@ -10,6 +10,17 @@ The aim of this project is to install several models onto the Unitree R1 Within 
 - 4.0. SLAM Motion
 - 5.0. Anything Else
 
+
+# Contacts
+
+|   Name    |    Role    |        Email       | 
+|-----------|------------|--------------------|
+| Michael   | Technician | something@edgehill |
+| Swagat    | Lecturer   | Somwthing@edgehill |
+| Jack Carr | Student    | 26211050@edgehill  |
+
+
+
 # 1.0. Setup
 
 # 2.0. YOLO
